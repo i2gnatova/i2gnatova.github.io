@@ -1,0 +1,142 @@
+/* Report artwork and charts only. Each report retains its own visual system. */
+.report-visuals{font-family:"Avenir Next",Avenir,Arial,sans-serif;color:#111;line-height:1.45;font-size:16px}
+.report-visuals h2{font:700 28px/1.15 Georgia,"Times New Roman",serif;letter-spacing:-.5px;margin-bottom:20px}
+.report-visuals h3{font:800 20px/1.15 "Avenir Next",Avenir,Arial,sans-serif;letter-spacing:0;margin:28px 0 12px;text-transform:uppercase}
+.report-visuals h4{font-size:18px;margin:0 0 10px;line-height:1.25}
+.report-visuals p{margin:8px 0 12px}
+.report-visuals figure{margin:24px 0 28px}
+.report-visuals figcaption,.report-visuals .report-source{font-size:13px;color:#555;margin-top:10px}
+.report-visuals .report-note{font-size:14px;color:#555;border-left:2px solid #ccc;padding-left:12px;margin:12px 0}
+.method-flow{list-style:none;margin:28px 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px}
+.method-flow>li{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);align-items:start;gap:15px;min-width:0}
+.method-step-orb{display:grid;place-items:center;aspect-ratio:1;border:1px solid #879bd2;border-radius:50%;font-size:21px;font-weight:700;letter-spacing:-.03em;color:#485d9a;background:#fff;position:relative;z-index:1}
+.method-flow li:nth-child(2) .method-step-orb,.method-flow li:nth-child(3) .method-step-orb{border-color:#a79bc8;color:#64528c}
+.method-flow li:nth-child(4) .method-step-orb{border-color:#d6a5b6;color:#805267}
+.method-flow li:nth-child(5) .method-step-orb,.method-flow li:nth-child(6) .method-step-orb{border-color:#a0b88e;color:#536d40}
+.method-step-copy{border-top:1px solid #d5d8de;padding-top:10px;min-width:0}
+.report-visuals .method-step-copy h4{font-size:17px;font-weight:750;margin:0 0 5px}
+.method-step-meta{display:block;font-size:12px;font-weight:700;color:#686178;letter-spacing:.025em;margin-bottom:7px}
+.report-visuals .method-step-copy p{font-size:15px;line-height:1.5;margin:0}
+.method-flow li:nth-child(odd):not(:last-child)::before{content:'';position:absolute;top:31px;left:auto;right:-28px;border-top:1px solid #aeb8c9;width:20px}
+.method-flow li:nth-child(odd):not(:last-child)::after{content:'';position:absolute;top:27px;right:-28px;width:7px;height:7px;border-top:1px solid #aeb8c9;border-right:1px solid #aeb8c9;transform:rotate(45deg)}
+@media(max-width:760px){.method-flow{grid-template-columns:1fr;gap:23px}.method-flow>li{grid-template-columns:52px minmax(0,1fr);gap:14px}.method-step-orb{font-size:19px}.method-flow li:not(:last-child)::before{content:'';position:absolute;top:60px;bottom:-14px;left:26px;right:auto;width:auto;border-top:0;border-left:1px solid #aeb8c9}.method-flow li:not(:last-child)::after{content:'';position:absolute;top:auto;bottom:-14px;left:22px;right:auto;width:7px;height:7px;border-top:1px solid #aeb8c9;border-right:1px solid #aeb8c9;transform:rotate(135deg)}}
+.report-divider{border:0;border-top:2px solid #c7c7c7;margin:26px 0}
+.report-grid{display:grid;gap:16px;align-items:stretch}
+.report-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.report-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.report-grid.four{grid-template-columns:repeat(4,minmax(0,1fr))}
+.report-art{width:100%;height:auto;display:block}
+.japan-economy{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:center}
+.japan-stat-cards{display:grid;gap:28px}
+.japan-stat-card{background:#f2c9d7;border-radius:12px;padding:22px;color:#000}
+.japan-stat-card h4{font-size:20px}
+.japan-stat-card dl{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}
+.japan-stat-card dl>div.wide{grid-column:1/-1}
+.japan-stat-card dt{font-size:12px;color:#4b3d42}
+.japan-stat-card dd{margin:0;font-weight:700;line-height:1.25}
+.japan-demographics{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center}
+.japan-donut{width:100%;max-width:440px;height:auto;margin:auto;display:block;font-family:"Avenir Next",Arial,sans-serif}
+.japan-profile{display:grid;gap:12px}
+.japan-profile>div{padding:19px 24px;border:2px solid #111;border-radius:11px}
+.japan-profile>div:nth-child(1){background:#f2dfc2}.japan-profile>div:nth-child(2){background:#facad9}.japan-profile>div:nth-child(3){background:#cfdbf9}
+.japan-profile h4{font-size:22px;font-weight:800;text-transform:uppercase}
+.japan-profile p{font-size:18px;line-height:1.25;margin:0}
+.japan-banners{display:grid;gap:26px}
+.japan-banner{display:grid;grid-template-columns:2fr 1fr;background:#000;border-radius:13px;overflow:hidden;color:#fff;min-height:130px;align-items:stretch}
+.japan-banner img{width:100%;height:100%;object-fit:cover;display:block}
+.japan-banner .art-icon{display:flex;justify-content:center;align-items:center;padding:22px;background:#000}
+.japan-banner .art-icon img{width:74px;height:auto;object-fit:contain}
+.japan-banner.story{grid-template-columns:1fr 2fr}.japan-banner.story>p,.japan-banner .banner-text{padding:22px;margin:0;align-self:center;font-size:17px}
+.japan-banner.story img{object-position:center}
+.japan-banner.total{grid-template-columns:1.4fr 1fr;align-items:center}
+.japan-banner.total strong{font-size:clamp(34px,6vw,64px);color:#f2ccd9;line-height:1;text-align:center;font-weight:500;padding:20px}
+.japan-banner.publisher{grid-template-columns:3fr 1fr}
+.japan-banner.publisher .art-icon{background:#f2ccd9}
+.japan-banner.publisher .art-icon img{width:94px}
+.japan-banner.influencers{grid-template-columns:1.4fr 1fr}
+.japan-banner.influencers strong{display:block;font-size:32px;line-height:1.1;margin-bottom:7px}
+.japan-tiles{display:grid;gap:7px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.japan-tiles.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.japan-tile{border:2px solid #111;border-radius:12px;background:#000;color:white;overflow:hidden;display:flex;flex-direction:column}
+.japan-tile .tile-art{display:grid;place-items:center;height:96px;background:#f2ccd9;border-radius:9px}
+.japan-tile .tile-art img{width:auto;height:48px;max-width:90%;object-fit:contain}
+.japan-color-filter{position:absolute;width:0;height:0;overflow:hidden}
+.japan-tile .tile-art img,.japan-banner.publisher .art-icon img{filter:grayscale(1) contrast(4);mix-blend-mode:multiply}
+.japan-banner:not(.publisher) .art-icon img{filter:url(#japan-pink-palette)}
+.japan-tile .tile-label{padding:12px 10px;display:flex;justify-content:space-between;gap:7px;align-items:center;flex:1;font-size:15px;line-height:1.2}
+.japan-tile .tile-label strong{white-space:nowrap}
+.report-rank{display:grid;grid-template-columns:minmax(0,1.5fr) 1fr;gap:28px;align-items:start}
+.rank-title{font-size:13px;color:#777;font-weight:800;text-transform:uppercase}
+.rank-list{list-style:none;margin:12px 0 0;padding:0 50px 0 0;display:grid;gap:8px;position:relative}
+.rank-list:after{content:"";position:absolute;right:10px;top:2px;bottom:0;width:3px;background:linear-gradient(#c4d600,#eef3c6)}
+.rank-list:before{content:"";position:absolute;right:4px;bottom:-6px;border-left:7px solid transparent;border-right:7px solid transparent;border-top:10px solid #eef3c6}
+.rank-list li{background:var(--rank-color);border-radius:100px;padding:6px 14px 6px 10px;font-weight:700;font-size:15px;display:flex;align-items:center;gap:10px;line-height:1.15;position:relative}
+.rank-list li img{width:27px;height:27px;flex:0 0 27px;border-radius:50%;object-fit:contain}
+.rank-list li:nth-child(1):after{content:"TOP 3";position:absolute;left:calc(100% + 4px);top:0;font-size:11px;line-height:1.1;font-weight:800;width:36px;text-align:center;border-left:2px dashed #111;height:118px;display:grid;place-items:center}
+.rank-callout{border-left:2px solid #b6b6b6;padding-left:20px;font-size:16px}
+.outsourcing-quotes{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.outsourcing-quotes>div+div{border-left:1px solid #aaa;padding-left:24px}
+.report-quote{border-top:2px solid #a2b6f5;border-bottom:2px solid #a2b6f5;position:relative;margin:20px 0;padding:16px 0;font-style:italic}
+.report-quote:before{content:'“';color:#a2b6f5;position:absolute;top:-18px;background:white;line-height:1;font-size:38px;padding-right:8px;font-weight:700}
+.report-quote:after{content:'”';color:#a2b6f5;position:absolute;bottom:-22px;right:0;background:white;line-height:1;font-size:38px;padding-left:8px;font-weight:700}
+.report-quote.lavender{border-color:#d4cde3}.report-quote.lavender:before,.report-quote.lavender:after{color:#d4cde3}
+.report-quote cite{font-style:normal;display:block;font-weight:700;margin-top:10px;font-size:14px}
+.xds-legend{display:flex;justify-content:flex-end;gap:23px;font-weight:700;font-size:14px;margin:0 0 12px}
+.xds-legend span{display:flex;align-items:center;gap:6px}.xds-legend i{width:17px;height:17px;border-radius:50%;display:inline-block}
+.xds-legend .first,.xds-bar.first{background:#321379}.xds-legend .second,.xds-bar.second{background:#9ab4f7}
+.xds-rows{display:grid}
+.xds-row{display:grid;grid-template-columns:minmax(130px,1fr) 2.6fr;gap:14px;align-items:center;padding:11px 0;border-bottom:2px dashed #dedede}
+.xds-row:last-child{border:0}.xds-row>strong{font-size:15px;line-height:1.25}
+.xds-pair{display:grid;gap:7px}.xds-line{display:grid;grid-template-columns:1fr 45px;gap:12px;align-items:center;font-size:14px;font-weight:700;text-align:right}
+.xds-track{height:13px;border-radius:12px;background:#ebebeb;overflow:hidden}.xds-bar{height:100%;display:block;border-radius:12px}
+.rate-map{position:relative;aspect-ratio:717/522;background:#fdfef9 url(assets/report-visuals/outsourcing-map.svg) center/100% 100% no-repeat;font-size:clamp(10px,1.2vw,15px);overflow:hidden}
+.rate-label{position:absolute;width:21.3%;height:12.5%;display:grid;grid-template-rows:1fr 1fr;border:1px solid #111;border-radius:2px;background:#fdfef9;font-weight:700;line-height:1.1;box-shadow:1px 1px 1px #bbb}
+.rate-label span,.rate-label strong{display:flex;align-items:center;padding:0 8%}.rate-label span{background:#b6c8f8;border-bottom:1px solid #111}.rate-label strong{font-weight:600}
+.rate-label.mexico{left:.2%;top:.4%}.rate-label.poland{left:35%;top:4.8%}.rate-label.china{left:78.5%;top:.4%}.rate-label.romania{left:25%;top:42.5%}.rate-label.brazil{left:.2%;top:69%}.rate-label.ukraine{left:41%;top:69%}.rate-label.argentina{left:.2%;top:87.3%}.rate-label.india{left:52.5%;top:87.3%}.rate-label.philippines{left:78.5%;top:87.3%}
+.rate-label.china span,.rate-label.india span,.rate-label.philippines span{background:#e0e6f8}
+.interactive-rates{border:1px solid #d5dce7;padding:clamp(12px,2.4vw,25px);background:#fdfef9}
+.rate-map-instruction{font-size:15px;color:#444;margin:0 0 12px}
+.rate-map-stage{position:relative;overflow:hidden;border:1px solid #e1e6ef;background:#fdfef9}
+.rates-svg{display:block;width:100%;height:auto;overflow:hidden}
+.rates-svg image{pointer-events:none;opacity:1;transition:opacity .16s}
+.has-selection .rates-svg image{opacity:.42}
+.rate-country{fill:#789df0;stroke:#567cc7;stroke-width:.6;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .16s,opacity .16s,stroke .16s;outline:none}
+.has-selection .rate-country:not(.is-active){fill:#b5c8f2;stroke:#a1b5df;opacity:.65}
+.rate-country.is-active,.rate-country:focus-visible{fill:#315bb7;stroke:#193d85;stroke-width:1.6;opacity:1}
+.rate-country:focus-visible{stroke:#172e60;stroke-width:2}
+.rate-tooltip{position:absolute;background:#253d66;color:white;padding:8px 11px;border-radius:4px;font-size:13px;font-weight:700;pointer-events:none;z-index:2;max-width:calc(100% - 12px);box-shadow:0 3px 12px #253d6633}
+.rate-selection{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;padding:14px 0;border-bottom:1px solid #d5dce7;color:#273d65}
+.rate-selection strong{font-size:18px}.rate-selection span{font-size:14px}
+.rate-country-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:12px 0}
+.rate-country-list button{display:flex;justify-content:space-between;gap:8px;align-items:baseline;padding:10px;border:1px solid #c9d4e8;border-radius:3px;background:#fff;color:#2d4164;font:14px/1.3 Arial,sans-serif;cursor:pointer;text-align:left;min-width:0}
+.rate-country-list button strong{white-space:nowrap;font-size:13px}
+.rate-country-list button.is-active{background:#e0e9fb;border-color:#315bb7;color:#193d85}
+.rate-clear{border:1px solid #b5c4db;background:white;color:#334b75;padding:7px 12px;font:14px/1.3 Arial,sans-serif;cursor:pointer}
+.rate-country-list button:focus-visible,.rate-clear:focus-visible{outline:2px solid #315bb7;outline-offset:2px}
+@media(max-width:600px){.rate-country-list{grid-template-columns:repeat(2,minmax(0,1fr))}.rate-country-list button{flex-wrap:wrap;gap:3px;padding:9px}.rate-selection{flex-direction:column}.rate-map-instruction{font-size:14px}}
+@media(prefers-reduced-motion:reduce){.rate-country,.rates-svg image{transition:none}}
+.generation-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px}
+.generation-card{border:2px solid #e2e2e2;padding:12px 8px 16px;text-align:left;min-width:0}
+.generation-card h4{font-size:16px;margin:0;white-space:normal}.generation-card small{font-size:11px;line-height:1.1;display:block;color:#555;min-height:32px}
+.generation-ring{--ring:#32910f;position:relative;aspect-ratio:1;width:100%;max-width:155px;border-radius:50%;margin:8px auto 14px;padding:11%;background:conic-gradient(var(--ring) calc(var(--value)*1%),#eee 0);box-shadow:0 0 0 3px white,0 0 0 6px #e4e4e4;display:grid;place-items:center}
+.generation-ring:before{content:"";background:white;border-radius:50%;position:absolute;inset:12%;border:2px solid #e6e6e6}.generation-ring strong{position:relative;font-size:clamp(20px,3.3vw,35px);font-weight:800}
+.gen-stat{border-top:1px solid #d7d7d7;padding:9px 0;font-size:12px;font-weight:700;color:#444}.gen-stat>span{display:block;margin-bottom:4px}.gen-stat div{display:flex;align-items:center;gap:5px}.gen-stat i{flex:1;position:relative;height:6px;background:#e6e6e6}.gen-stat i:before{content:"";position:absolute;inset:0 auto 0 0;width:calc(var(--value)*1%);background:var(--bar,#35ad10)}.gen-stat strong{font-size:12px}.gen-stat.view i{--bar:#65d246}.gen-stat.other i{--bar:#a7aea3}
+.report-diagram{width:100%;height:auto;display:block;font-family:"Avenir Next",Arial,sans-serif}
+.report-diagram text{paint-order:stroke;stroke:none}
+.creator-overview{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.creator-overview>div+div{border-left:1px solid #ccc;padding-left:24px;align-self:center}
+.creator-metric{display:grid;grid-template-columns:76px 1fr;gap:15px;align-items:center;margin:22px 0;color:#111}
+.creator-metric svg{width:76px;height:76px;border:3px solid #9ab1fb;padding:4px;stroke:#9ab1fb;fill:none;stroke-width:2}
+.creator-metric strong{display:block;color:#9ab1fb;font-size:clamp(36px,5.6vw,70px);font-weight:750;line-height:1}.creator-metric span{font-weight:700;display:block;margin-top:5px}
+.report-chart{width:100%;height:auto;display:block;font-family:"Avenir Next",Arial,sans-serif}
+.report-scroll{max-width:100%;overflow-x:auto;overflow-y:hidden;padding-bottom:4px}
+.region-layout{display:grid;grid-template-columns:1fr 2.1fr;gap:20px;align-items:center;margin-bottom:22px}
+.region-legend{display:grid;gap:10px;font-size:14px;font-weight:700}.region-legend span{display:flex;align-items:center;gap:7px}.region-legend i{width:16px;height:16px;display:block;background:var(--color)}
+.region-stack{display:flex;align-items:flex-end;gap:7px;height:330px;padding-top:24px;border-bottom:2px solid #444}
+.region-column{height:var(--height);flex:1;display:flex;flex-direction:column;position:relative;min-width:0;gap:2px}
+.region-total{position:absolute;bottom:calc(100% + 5px);left:50%;transform:translateX(-50%);background:white;border:1px solid #888;font-size:12px;font-weight:bold;white-space:nowrap;padding:2px 3px;color:#666}
+.region-segment{display:grid;place-items:center;flex:var(--part);background:var(--color);font-size:clamp(9px,1.25vw,14px);font-weight:700;min-height:16px;overflow:hidden}
+.region-year{font-size:13px;font-weight:700;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap}
+.region-chart{padding-bottom:24px}
+@media(max-width:760px){.japan-economy,.japan-demographics,.report-rank,.outsourcing-quotes,.creator-overview,.region-layout{grid-template-columns:1fr}.japan-economy .report-art{max-width:270px;margin:auto}.japan-demographics .japan-donut{max-width:400px}.report-visuals{font-size:15px}.report-visuals h3{font-size:18px}.japan-tiles,.japan-tiles.three{grid-template-columns:1fr 1fr}.japan-banner{min-height:100px}.japan-banner.story,.japan-banner.total,.japan-banner.influencers{grid-template-columns:1fr}.japan-banner.story img,.japan-banner.influencers img{max-height:160px}.japan-banner .banner-text{padding:16px}.japan-banner.publisher{grid-template-columns:2fr 1fr}.japan-banner .art-icon{padding:10px}.rank-callout,.outsourcing-quotes>div+div,.creator-overview>div+div{border-left:0;padding-left:0}.generation-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.generation-card:last-child{grid-column:1/-1;max-width:220px}.rate-map{font-size:clamp(6px,1.6vw,11px)}.rate-label span,.rate-label strong{padding:5% 6%}.xds-row{grid-template-columns:1fr;gap:5px}.xds-line{grid-template-columns:1fr 36px}.region-stack{height:260px}.region-legend{grid-template-columns:1fr 1fr}.report-chart{min-width:0}}
+@media(max-width:760px){.report-scroll .rate-map{min-width:650px;font-size:12px}.report-scroll .report-chart,.report-scroll .report-diagram{min-width:620px}.japan-tile .tile-label{font-size:13px;flex-wrap:wrap}}
